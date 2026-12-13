@@ -1,0 +1,6 @@
+
+      - name: Preparar Android SDK
+        uses: android-actions/setup-android@v3
+        with:
+          cmdline-tools-version: 14742923
+          accept-android-sdk-licenses: true
